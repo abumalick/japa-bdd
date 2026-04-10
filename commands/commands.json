@@ -1,0 +1,47 @@
+{
+  "commands": [
+    {
+      "commandName": "bdd:steps",
+      "description": "List all BDD step definitions",
+      "help": "",
+      "namespace": "bdd",
+      "aliases": [],
+      "flags": [],
+      "args": [
+        {
+          "name": "mode",
+          "argumentName": "mode",
+          "required": false,
+          "description": "Show only unused step definitions (pass \"unused\")",
+          "type": "string"
+        }
+      ],
+      "options": {
+        "startApp": true
+      },
+      "filePath": "../build/commands/bdd_steps.js"
+    },
+    {
+      "commandName": "bdd:scenarios",
+      "description": "List all BDD scenarios",
+      "help": "",
+      "namespace": "bdd",
+      "aliases": [],
+      "flags": [],
+      "args": [
+        {
+          "name": "feature",
+          "argumentName": "feature",
+          "required": false,
+          "description": "Filter by feature name (case-insensitive partial match)",
+          "type": "string"
+        }
+      ],
+      "options": {
+        "startApp": true
+      },
+      "filePath": "../build/commands/bdd_scenarios.js"
+    }
+  ],
+  "version": 1
+}

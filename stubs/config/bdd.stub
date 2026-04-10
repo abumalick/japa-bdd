@@ -1,0 +1,23 @@
+{{{
+  exports({ to: app.configPath('bdd.ts') })
+}}}
+import { defineConfig } from 'japa-bdd'
+
+export default defineConfig({
+  /**
+   * Directory containing step definition files
+   * Files should be named *.steps.ts
+   */
+  stepsDirectory: 'tests/steps/definitions',
+
+  /**
+   * Directory containing scenario spec files
+   * Files should be named *.spec.ts
+   */
+  scenariosDirectory: 'tests/browser/scenarios',
+
+  /**
+   * Output directory for documentation and debug artifacts
+   */
+  outputDirectory: 'tmp',
+})

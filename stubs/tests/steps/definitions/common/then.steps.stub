@@ -1,0 +1,9 @@
+{{{
+  exports({ to: app.makePath('tests/steps/definitions/common/then.steps.ts') })
+}}}
+import { Then } from 'japa-bdd'
+
+Then('I should see {string}', async (ctx, text) => {
+  const page = ctx.require('page')
+  await page.getByText(text).waitFor()
+})

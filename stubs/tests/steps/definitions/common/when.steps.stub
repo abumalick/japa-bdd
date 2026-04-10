@@ -1,0 +1,9 @@
+{{{
+  exports({ to: app.makePath('tests/steps/definitions/common/when.steps.ts') })
+}}}
+import { When } from 'japa-bdd'
+
+When('I click the {string} button', async (ctx, buttonText) => {
+  const page = ctx.require('page')
+  await page.getByRole('button', { name: buttonText }).click()
+})

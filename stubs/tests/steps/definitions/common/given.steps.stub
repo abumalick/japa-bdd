@@ -1,0 +1,9 @@
+{{{
+  exports({ to: app.makePath('tests/steps/definitions/common/given.steps.ts') })
+}}}
+import { Given } from 'japa-bdd'
+
+Given('I am on the {string} page', async (ctx, path) => {
+  const page = await ctx.japaContext.visit(path)
+  ctx.set('page', page)
+})
