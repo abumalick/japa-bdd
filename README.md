@@ -1,16 +1,19 @@
 # japa-bdd
 
-BDD/Gherkin testing utilities for Japa and AdonisJS.
+BDD/Gherkin testing utilities for Japa, designed for AdonisJS projects.
+
+> **Requires AdonisJS.** This package targets AdonisJS apps (v6 or v7) that run their tests through the AdonisJS test runner. The `configure` command and ace commands (`bdd:steps`, `bdd:scenarios`) ship as TypeScript source and rely on the AdonisJS toolchain (tsx) to load them. Plain Node/Japa projects without AdonisJS are not supported.
 
 ## Installation
 
 ```bash
-bun add japa-bdd
+node ace add japa-bdd
 ```
 
-For AdonisJS projects, run the configure command to scaffold config and step definition stubs:
+Or install manually and run the configure command to scaffold config and step definition stubs:
 
 ```bash
+bun add japa-bdd
 node ace configure japa-bdd
 ```
 
