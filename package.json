@@ -51,7 +51,7 @@
     "testing",
     "adonisjs"
   ],
-  "author": "",
+  "author": "Abdullah Hilson <abdullah.hilson@gmail.com>",
   "license": "MIT",
   "peerDependencies": {
     "@adonisjs/core": "^6.0.0 || ^7.0.0",

@@ -1,2 +1,19 @@
 node_modules
 build
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Temp / debug output
+.tmp/
+tmp/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
