@@ -1,6 +1,6 @@
 {
   "name": "japa-bdd",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "BDD/Gherkin testing utilities for Japa and AdonisJS",
   "type": "module",
   "main": "./build/index.js",
